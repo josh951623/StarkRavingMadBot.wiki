@@ -30,3 +30,5 @@ Example:
 Ends the poll and displays the results
     $vote result
 ## Planned Features
+ - Have polls end after a set time instead of ending them manually
+ - Allow moderation votes such as `kick`
