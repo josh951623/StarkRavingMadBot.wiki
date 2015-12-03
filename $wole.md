@@ -1,1 +1,1 @@
-@swolebro's personal ego generator. Use liberally, especially when talking about #fitness
+@swolebro's personal ego generator. Use liberally, especially when talking about #fitness.
